@@ -12,7 +12,7 @@ import plotly.express as px
 # Page Setup
 # ============================================================
 st.set_page_config(
-    page_title="Radiant Glow | Analytics Dashboard",
+    page_title="Analytics Dashboard",
     page_icon="💎",
     layout="wide"
 )
@@ -49,7 +49,7 @@ model, scaler, features = load_models()
 # Dashboard Header
 # ============================================================
 st.markdown("""
-<h1 style='text-align:center; color:#0078FF;'>💎 Radiant Glow Business Intelligence Dashboard</h1>
+<h1 style='text-align:center; color:#0078FF;'>Engineer/Mohamed Hassan Business Intelligence Dashboard</h1>
 <p style='text-align:center; color:gray; font-size:16px;'>
 Comprehensive insights into sales performance, marketing efficiency, and revenue predictions.
 </p>
@@ -265,4 +265,4 @@ else:
 # ============================================================
 st.markdown("---")
 st.divider()
-st.caption("All Rights Reserved© 2025 | Radiant Glow Analytics.")
+st.caption("All Rights Reserved© 2025 | M.H.A")
